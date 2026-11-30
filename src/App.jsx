@@ -44,7 +44,7 @@ export default function App() {
       </header>
 
       <section className="hero">
-        <h1>Fresh finds for every day</h1>
+        <h1>Latest Fashions for every day</h1>
         <p>Pick your favourites and build your cart in seconds.</p>
       </section>
 
