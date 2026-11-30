@@ -1,15 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap');
 
 :root {
-  --ink: #1F1B4D;
-  --indigo: #4B3FD6;
-  --indigo-dark: #3A2FB8;
-  --sun: #FFC93C;
-  --bg: #F6F4FF;
+  --ink: #23402F;
+  --berry: #D6457A;
+  --berry-dark: #B5336A;
+  --butter: #FFE08A;
+  --bg: #EEF5EC;
   --card: #FFFFFF;
-  --muted: #6B6890;
-  --line: #E4E0F7;
-  font-family: 'DM Sans', system-ui, sans-serif;
+  --muted: #5F7A68;
+  --stitch: #B9D3BE;
+  font-family: 'Nunito', system-ui, sans-serif;
   color: var(--ink);
   background: var(--bg);
 }
@@ -17,4 +17,4 @@
 * { box-sizing: border-box; }
 body { margin: 0; min-height: 100vh; background: var(--bg); }
 button { font-family: inherit; cursor: pointer; }
-:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--berry); outline-offset: 2px; }
